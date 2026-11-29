@@ -3410,5 +3410,65 @@
  "ak:31773": {
   "kid": false,
   "kind": null
+ },
+ "lotte:0406:SNM00000000000576213": {
+  "kid": true,
+  "kind": "play"
+ },
+ "lotte:0341:SNM00000000000576534": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000576547": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000575534": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000575140": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:31673": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:31630": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:31629": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:31628": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:31627": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:31620": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:31619": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:31618": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:31617": {
+  "kid": false,
+  "kind": null
+ },
+ "mallnews:스타필드 수원:2026-11-18:별마당도서관크리스마스팝업북전시": {
+  "kid": true,
+  "kind": "play"
  }
 }
