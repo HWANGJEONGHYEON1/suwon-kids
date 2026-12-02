@@ -3618,5 +3618,49 @@
  "mallnews:스타필드 수원:2026-11-18:크리스마스팝업북전시": {
   "kid": true,
   "kind": "play"
+ },
+ "lotte:0406:SNM00000000000576793": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000574876": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000578581": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "lotte:0349:SNM00000000000560743": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000576705": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000578562": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000578537": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000578501": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000578474": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000574552": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000577111": {
+  "kid": false,
+  "kind": null
  }
 }
