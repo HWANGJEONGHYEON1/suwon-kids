@@ -4142,5 +4142,25 @@
  "lotte:0341:SNM00000000000579195": {
   "kid": false,
   "kind": null
+ },
+ "hyundai:E4802612518870": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612518891": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612518893": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32071": {
+  "kid": false,
+  "kind": null
+ },
+ "starfield-brand:EV202611301549543399": {
+  "kid": false,
+  "kind": null
  }
 }
