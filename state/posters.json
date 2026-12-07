@@ -386,5 +386,24 @@
   "time": "",
   "venue": "D홀 B3",
   "price": ""
+ },
+ "https://www.starfield.co.kr/cdn/starfield_09/evt/20261207/IM20261207034639011667.jpg": {
+  "programs": [
+   {
+    "name": "화성의과학대학교 시범단",
+    "date": "12.12(토)",
+    "time": "오후 3시",
+    "age": ""
+   },
+   {
+    "name": "변재영 선수",
+    "date": "12.12(토)",
+    "time": "오후 3시",
+    "age": ""
+   }
+  ],
+  "time": "오후 3시",
+  "venue": "4F 별마당도서관",
+  "price": ""
  }
 }
