@@ -4202,5 +4202,33 @@
  "ak:32075": {
   "kid": false,
   "kind": null
+ },
+ "lotte:0349:SNM00000000000578768": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000578559": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000579670": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000579852": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "lotte:0341:SNM00000000000579775": {
+  "kid": true,
+  "kind": "play"
+ },
+ "hyundai:E4802612519113": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:31993": {
+  "kid": false,
+  "kind": null
  }
 }
