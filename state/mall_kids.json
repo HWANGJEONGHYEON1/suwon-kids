@@ -4230,5 +4230,69 @@
  "ak:31993": {
   "kid": false,
   "kind": null
+ },
+ "lotte:0406:SNM00000000000579448": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0406:SNM00000000000580072": {
+  "kid": true,
+  "kind": "play"
+ },
+ "lotte:0406:SNM00000000000580003": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000575126": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000579571": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000580112": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000580132": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000580046": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000579701": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000580062": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000576777": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "lotte:0355:SNM00000000000579970": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000579800": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000579925": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612518677": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32232": {
+  "kid": false,
+  "kind": null
  }
 }
