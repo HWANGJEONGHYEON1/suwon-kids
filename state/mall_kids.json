@@ -4294,5 +4294,317 @@
  "ak:32232": {
   "kid": false,
   "kind": null
+ },
+ "lotte:0406:SNM00000000000579813": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0406:SNM00000000000580123": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000580191": {
+  "kid": true,
+  "kind": "play"
+ },
+ "lotte:0349:SNM00000000000580412": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000579158": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000580429": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000579377": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000579838": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000579924": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000579905": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000579973": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000580340": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000580314": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000580124": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000579994": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520146": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520151": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520154": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520155": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520157": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520160": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520327": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612519856": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520032": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520053": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612518778": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "hyundai:E4802612520041": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520051": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520049": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612519793": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612520129": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612519655": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612519378": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612519344": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32356": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32355": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32354": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32353": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32348": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32330": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32329": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32328": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32327": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32326": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32325": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32324": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32323": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32321": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32320": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32318": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32317": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32316": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32315": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32314": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32313": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32312": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32311": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32310": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32309": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32308": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32307": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32305": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32304": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32303": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32301": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32299": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32298": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32278": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32273": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32269": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32268": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32266": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32265": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32264": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32263": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32260": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32235": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "ak:32234": {
+  "kid": true,
+  "kind": "shop"
  }
 }
