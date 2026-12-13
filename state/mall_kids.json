@@ -4606,5 +4606,113 @@
  "ak:32234": {
   "kid": true,
   "kind": "shop"
+ },
+ "lotte:0406:SNM00000000000580803": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0406:SNM00000000000580796": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "lotte:0406:SNM00000000000580481": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0406:SNM00000000000580530": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0406:SNM00000000000580121": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000576251": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000576131": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000580414": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000580341": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000580141": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000579964": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000579683": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000580527": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000580260": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000579779": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000579690": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000578814": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000580480": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32391": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32390": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32388": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32384": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32383": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32382": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32360": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "ak:32345": {
+  "kid": false,
+  "kind": null
+ },
+ "starfield-brand:EV202611301550353400": {
+  "kid": false,
+  "kind": null
  }
 }
