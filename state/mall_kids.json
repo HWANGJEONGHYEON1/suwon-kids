@@ -4742,5 +4742,69 @@
  "lotte:0341:SNM00000000000580882": {
   "kid": false,
   "kind": null
+ },
+ "lotte:0406:SNM00000000000581134": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "lotte:0349:SNM00000000000581271": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0349:SNM00000000000581005": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000580900": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000580727": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0341:SNM00000000000580106": {
+  "kid": false,
+  "kind": null
+ },
+ "lotte:0355:SNM00000000000581201": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32506": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32505": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32504": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32503": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32502": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32507": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32440": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "ak:32428": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32423": {
+  "kid": false,
+  "kind": null
  }
 }
