@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T05:02",
+ "updated": "2026-12-22T05:02",
  "week": [
-  "2026-12-21",
+  "2026-12-22",
   "2026-12-27"
  ],
  "events": [
@@ -50,15 +50,15 @@
    "festival": false
   },
   {
-   "id": "naver:용인:2026-12-17:크리스마스판타지블링블링XMas퍼레이드",
+   "id": "naver:용인:2026-12-17:블링블링XMas퍼레이드",
    "source": "naver",
-   "title": "크리스마스 판타지 블링블링 X-Mas 퍼레이드",
+   "title": "블링블링 X-Mas 퍼레이드",
    "start": "2026-12-17",
    "end": "2026-12-31",
    "time": null,
    "place": "에버랜드",
    "address": "경기도 용인시 에버랜드",
-   "url": "https://www.newsis.com/view/NISI20261217_0021571914",
+   "url": "https://www.newsis.com/view/NISI20261217_0021571913",
    "target": "누구나",
    "host": null,
    "summary": null,
@@ -105,7 +105,7 @@
    "url": "https://www.suwon.go.kr/culture/ingCultureView.do?ctrSeqNo=2206",
    "target": "누구나",
    "host": "수원특례시",
-   "summary": "크리스마스 캐럴과 게임음악, 합창과 오케스트라, 뮤지컬배우와 밴드 무대",
+   "summary": null,
    "area": "기타",
    "image": null,
    "age": null,
@@ -178,32 +178,6 @@
    "price": "무료",
    "booking": null,
    "place_photo": null,
-   "program": null,
-   "festival": false
-  },
-  {
-   "id": "naver:용인:2026-12-23:키즈클래식연말특별공연MERRYPOPMAS",
-   "source": "naver",
-   "title": "키즈클래식 연말 특별 공연 ‘MERRY POPMAS!’",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "time": null,
-   "place": "용인포은아트홀",
-   "address": "경기도 용인시 용인포은아트홀",
-   "url": "https://www.kyeonggi.com/article/20261217580533",
-   "target": "누구나",
-   "host": null,
-   "summary": null,
-   "area": "용인",
-   "image": null,
-   "age": null,
-   "price": null,
-   "booking": null,
-   "place_photo": {
-    "url": "https://tong.visitkorea.or.kr/cms/resource/65/4109565_image2_1.jpg",
-    "credit": "한국관광공사 / 공공누리 제1유형",
-    "title": "용인포은아트홀"
-   },
    "program": null,
    "festival": false
   },
