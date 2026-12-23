@@ -5050,5 +5050,173 @@
  "ak:32722": {
   "kid": false,
   "kind": null
+ },
+ "ak:32883": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32882": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "ak:32872": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32858": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32857": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32833": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "ak:32830": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32829": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32832": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "ak:32826": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32817": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32809": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32808": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32807": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32805": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32806": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32801": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32800": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32794": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32756": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32754": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32753": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32749": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32752": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32751": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32748": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32747": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32746": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32745": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32740": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "ak:32739": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32738": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32737": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32735": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32733": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32732": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32730": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32729": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32728": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32734": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32721": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32720": {
+  "kid": false,
+  "kind": null
  }
 }
