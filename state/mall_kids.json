@@ -5218,5 +5218,41 @@
  "ak:32720": {
   "kid": false,
   "kind": null
+ },
+ "hyundai:E4802612521956": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612522291": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612522062": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612522421": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612522319": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612522425": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612521115": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612521299": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612521505": {
+  "kid": false,
+  "kind": null
  }
 }
