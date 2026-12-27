@@ -5258,5 +5258,21 @@
  "mallnews:스타필드 수원:2026-12-24:디어테일연말팝업스토어": {
   "kid": false,
   "kind": null
+ },
+ "ak:32719": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "ak:32717": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32686": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "ak:32682": {
+  "kid": true,
+  "kind": "shop"
  }
 }
