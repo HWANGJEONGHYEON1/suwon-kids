@@ -5274,5 +5274,17 @@
  "ak:32682": {
   "kid": true,
   "kind": "shop"
+ },
+ "ak:32929": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32922": {
+  "kid": false,
+  "kind": null
+ },
+ "mallnews:AK플라자 수원:2026-12-29:슈가슈가룬팝업스토어": {
+  "kid": true,
+  "kind": "play"
  }
 }

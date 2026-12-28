@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T05:01",
+ "updated": "2026-12-29T05:01",
  "week": [
-  "2026-12-28",
+  "2026-12-29",
   "2027-01-03"
  ],
  "events": [
@@ -86,6 +86,28 @@
    "summary": "한겨울, 하와이로 떠나는 시간 여행 또는 당신이 몰랐던 하와이 오후 2시",
    "area": "스타필드 수원",
    "image": "https://www.starfield.co.kr/cdn/starfield_09/evt/20261216/IM20261216113332660608.jpg",
+   "age": null,
+   "price": null,
+   "booking": null,
+   "place_photo": null,
+   "program": null,
+   "festival": false
+  },
+  {
+   "id": "naver:동탄:2027-01-02:시그니처키친스위트팝업스토어",
+   "source": "naver",
+   "title": "시그니처 키친 스위트 팝업스토어",
+   "start": "2027-01-02",
+   "end": "2027-01-18",
+   "time": null,
+   "place": "LG전자 베스트샵 롯데 동탄점",
+   "address": "경기도 화성시 동탄구 LG전자 베스트샵 롯데 동탄점",
+   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70327",
+   "target": "누구나",
+   "host": null,
+   "summary": "시그니처 키친 스위트 팝업스토어 행사",
+   "area": "동탄",
+   "image": null,
    "age": null,
    "price": null,
    "booking": null,
