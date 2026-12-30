@@ -5290,5 +5290,161 @@
  "ak:32923": {
   "kid": true,
   "kind": "shop"
+ },
+ "ak:33110": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33091": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33073": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33071": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33070": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33064": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32984": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32521": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32346": {
+  "kid": true,
+  "kind": "play"
+ },
+ "ak:33080": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33079": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33078": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33077": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33028": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33027": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:33026": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32998": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32997": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32996": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32995": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32994": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32993": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32992": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32991": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32989": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32988": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32987": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32986": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32983": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32981": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32980": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32938": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32937": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32936": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32935": {
+  "kid": false,
+  "kind": null
+ },
+ "ak:32932": {
+  "kid": false,
+  "kind": null
+ },
+ "starfield-brand:EV202612301415573607": {
+  "kid": false,
+  "kind": null
+ },
+ "mallnews:현대백화점 판교:2027-01-02:포켓몬포코피아팝업": {
+  "kid": true,
+  "kind": "play"
+ },
+ "mallnews:현대백화점 판교:2027-01-02:포켓몬포코피아팝업스토어": {
+  "kid": true,
+  "kind": "play"
  }
 }
