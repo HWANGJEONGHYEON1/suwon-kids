@@ -5446,5 +5446,53 @@
  "mallnews:현대백화점 판교:2027-01-02:포켓몬포코피아팝업스토어": {
   "kid": true,
   "kind": "play"
+ },
+ "hyundai:E4802612523965": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612524224": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612524051": {
+  "kid": true,
+  "kind": "shop"
+ },
+ "hyundai:E4802612523797": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612523769": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612523601": {
+  "kid": true,
+  "kind": "play"
+ },
+ "hyundai:E4802612524062": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612523530": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612522980": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612523734": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612523723": {
+  "kid": false,
+  "kind": null
+ },
+ "hyundai:E4802612523934": {
+  "kid": false,
+  "kind": null
  }
 }
